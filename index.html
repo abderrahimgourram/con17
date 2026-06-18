@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="h-full select-none">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>ملاذ الروح والعهد الأبدي الخالد</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --ios-top: env(safe-area-inset-top, 24px);
+            --ios-bottom: env(safe-area-inset-bottom, 24px);
+        }
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: radial-gradient(circle at center, #0a0106 0%, #020002 100%);
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+            min-height: 100dvh;
+            min-height: -webkit-fill-available;
+        }
+        html {
+            height: -webkit-fill-available;
+        }
+        .poetic-flow {
+            font-family: 'Amiri', serif;
+            line-height: 2.4;
+            font-size: 1.45rem;
+            letter-spacing: 0.02em;
+            word-spacing: 0.08em;
+            text-shadow: 0 2px 12px rgba(244, 63, 94, 0.15);
+        }
+        .glass-panel {
+            background: rgba(10, 2, 7, 0.85);
+            backdrop-filter: blur(35px);
+            -webkit-backdrop-filter: blur(35px);
+            border: 1px solid rgba(244, 63, 94, 0.15);
+            box-shadow: 0 25px 55px -12px rgba(0, 0, 0, 0.98);
+        }
+        .active-tab {
+            background: linear-gradient(135deg, rgba(244, 63, 94, 0.3) 0%, rgba(212, 163, 89, 0.15) 100%);
+            border-color: rgba(244, 63, 94, 0.7);
+            box-shadow: 0 0 35px rgba(244, 63, 94, 0.35);
+            transform: scale(1.02);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.95);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(244, 63, 94, 0.4);
+            border-radius: 10px;
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            30% { transform: scale(1.08); }
+            45% { transform: scale(1.03); }
+            70% { transform: scale(1.12); }
+        }
+        .animate-heartbeat {
+            animation: heartbeat 1.8s infinite ease-in-out;
+        }
+        @keyframes subtleDrift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animated-bg {
+            background: linear-gradient(-45deg, #090105, #010001, #14020e, #010001);
+            background-size: 300% 300%;
+            animation: subtleDrift 25s ease infinite;
+        }
+        .pulse-ring {
+            box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.6);
+            animation: pulse-glow 2.5s infinite cubic-bezier(0.66, 0, 0, 1);
+        }
+        @keyframes pulse-glow {
+            to { box-shadow: 0 0 0 45px rgba(244, 63, 94, 0); }
+        }
+        .ios-top-pad {
+            padding-top: calc(var(--ios-top) + 1rem);
+        }
+        .ios-bottom-pad {
+            padding-bottom: calc(var(--ios-bottom) + 2rem);
+        }
+    </style>
+</head>
+<body class="text-rose-100 min-h-screen relative selection:bg-rose-950 selection:text-white animated-bg pb-safe flex flex-col justify-between">
+
+    <canvas id="loveFieldCanvas" class="fixed top-0 left-0 w-full h-full pointer-events-none z-0"></canvas>
+
+    <div id="toastNotification" class="fixed bottom-12 left-1/2 -translate-x-1/2 z-50 transform translate-y-24 opacity-0 transition-all duration-500 glass-panel px-6 py-4 rounded-full flex items-center space-x-3 space-x-reverse border border-rose-500/30 w-[92%] max-w-md justify-center shadow-[0_10px_40px_rgba(244,63,94,0.2)]">
+        <span class="text-2xl" id="toastIcon">❤️</span>
+        <span class="text-sm font-bold text-rose-100" id="toastText"></span>
+    </div>
+
+    <div id="heartSyncPortal" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#040103] transition-opacity duration-1000 p-4 text-center ios-top-pad ios-bottom-pad">
+        <div class="max-w-md w-full glass-panel p-8 md:p-12 rounded-[3rem] border border-rose-500/30 flex flex-col items-center space-y-10 shadow-[0_0_150px_rgba(244,63,94,0.2)]">
+            
+            <div class="space-y-5">
+                <span class="text-[11px] uppercase tracking-[0.3em] text-rose-400 font-bold block">مساحة الود والوفاء الطاهر الممتد</span>
+                <h1 class="text-2xl md:text-4xl font-black text-rose-100 tracking-wide leading-tight">أهلاً بكِ<br><span class="text-rose-300">يا سكن الروح</span></h1>
+                <p class="text-rose-200/80 leading-relaxed text-sm max-w-xs mx-auto">
+                    هنا دوّنتُ لكِ تفاصيل عهدنا الصادق وسهرنا الطويل. ضعي إصبعكِ برفق على قلب الوجد بالأسفل لفتح صفحات قصتنا العظيمة التي دامت سبعة عشر شهراً، طهرها كبياض قلبكِ.
+                </p>
+            </div>
+
+            <div class="relative flex flex-col items-center py-6">
+                <button id="syncButton" onmousedown="startSyncProcess()" onmouseup="stopSyncProcess()" ontouchstart="startSyncProcess()" ontouchend="stopSyncProcess()" class="w-24 h-24 flex items-center justify-center bg-rose-950/40 rounded-full border border-rose-500/40 shadow-[0_0_40px_rgba(244,63,94,0.4)] cursor-pointer pulse-ring relative z-10 select-none outline-none transition-transform duration-300 active:scale-90">
+                    <i class="fa-solid fa-heart text-rose-500 text-5xl animate-pulse drop-shadow-[0_0_15px_rgba(244,63,94,0.8)]"></i>
+                </button>
+                <div class="absolute -bottom-8 text-[11px] text-rose-400 font-bold whitespace-nowrap" id="syncInstruction">اضغطي مطولاً لتتلاقى الأرواح وتُفتح البوابة</div>
+            </div>
+
+            <div class="w-full bg-black/80 rounded-full h-2 overflow-hidden border border-rose-500/20 max-w-[240px]">
+                <div id="syncProgress" class="bg-gradient-to-r from-rose-600 via-pink-500 to-amber-500 h-full w-0 transition-all duration-150 rounded-full shadow-[0_0_10px_rgba(244,63,94,0.8)]"></div>
+            </div>
+
+            <div class="flex items-center space-x-2 space-x-reverse text-[11px] text-amber-300/90 font-bold" id="syncStatus">
+                <i class="fa-solid fa-sparkles animate-bounce"></i>
+                <span>كل حرف في هذا المحراب كُتب بصدق نبضات قلبي ترحيباً بكِ</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="mainDashboard" class="opacity-0 transition-opacity duration-1000 relative z-10 max-w-7xl mx-auto px-4 w-full flex-grow flex flex-col hidden ios-top-pad ios-bottom-pad">
+        
+        <header class="flex flex-col md:flex-row justify-between items-center glass-panel px-8 py-6 rounded-[2.5rem] mb-8 border-rose-500/20 gap-5 mt-4">
+            <div class="flex items-center space-x-5 space-x-reverse">
+                <div class="relative">
+                    <div class="w-16 h-16 bg-gradient-to-tr from-rose-600 to-amber-500 rounded-full flex items-center justify-center text-3xl font-black border-2 border-rose-400 shadow-[0_0_20px_rgba(244,63,94,0.5)] animate-heartbeat text-white">
+                        ف
+                    </div>
+                    <span class="absolute bottom-0 right-0 w-4 h-4 bg-rose-500 border-2 border-[#0a0106] rounded-full animate-ping"></span>
+                </div>
+                <div>
+                    <h1 class="text-xl md:text-2xl font-black text-rose-100 drop-shadow-md">سجل الود الخالد والنبض الأبدي</h1>
+                    <p class="text-xs md:text-sm text-rose-300 font-bold mt-1">قصتنا التي تحدّت برودة المسافات وصنعت وطناً دافئاً في أعماق قلبينا</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center space-x-5 space-x-reverse bg-black/30 p-3 rounded-2xl border border-rose-500/10">
+                <div class="flex flex-col text-right">
+                    <span class="text-[9px] text-rose-400 uppercase font-black tracking-wider">ميثاق البداية</span>
+                    <span class="text-sm text-amber-300 font-bold">19 يناير 2025</span>
+                </div>
+                <div class="h-8 w-[1px] bg-rose-500/30"></div>
+                <div class="flex flex-col text-right">
+                    <span class="text-[9px] text-rose-400 uppercase font-black tracking-wider">تمام العهد</span>
+                    <span class="text-sm text-rose-300 font-bold">19 يونيو 2026</span>
+                </div>
+                <div class="h-8 w-[1px] bg-rose-500/30"></div>
+                <button id="bgMusicBtn" onclick="toggleMusic()" class="p-4 rounded-full bg-rose-600/20 border border-rose-500/30 hover:bg-rose-600/40 transition-all text-rose-200 flex items-center justify-center shadow-lg active:scale-95">
+                    <i id="musicPlayIcon" class="fa-solid fa-music text-base animate-pulse"></i>
+                    <i id="musicMuteIcon" class="fa-solid fa-volume-xmark text-base hidden"></i>
+                </button>
+            </div>
+        </header>
+
+        <section class="mb-8">
+            <div class="glass-panel p-8 rounded-[2.5rem] border border-rose-500/20 shadow-[0_10px_30px_rgba(0,0,0,0.5)] relative overflow-hidden text-center">
+                <h2 class="text-sm font-black mb-6 text-rose-200 flex items-center justify-center gap-2 drop-shadow-md">
+                    <i class="fa-solid fa-hourglass-half text-amber-400 animate-spin" style="animation-duration: 3s;"></i>
+                    <span>عداد الأيام واللحظات التي عشناها روحاً واحدة في البعاد</span>
+                </h2>
+                
+                <div class="grid grid-cols-3 md:grid-cols-6 gap-3 max-w-5xl mx-auto">
+                    <div class="glass-panel p-4 rounded-2xl border-rose-500/20 text-center hover:bg-rose-950/40 transition-colors">
+                        <span id="years" class="block text-3xl font-black text-amber-400 font-mono drop-shadow-lg">0</span>
+                        <span class="text-[11px] text-rose-300 font-bold mt-2 block uppercase tracking-wider">سنة</span>
+                    </div>
+                    <div class="glass-panel p-4 rounded-2xl border-rose-500/20 text-center hover:bg-rose-950/40 transition-colors">
+                        <span id="months" class="block text-3xl font-black text-rose-400 font-mono drop-shadow-lg">0</span>
+                        <span class="text-[11px] text-rose-300 font-bold mt-2 block uppercase tracking-wider">شهر</span>
+                    </div>
+                    <div class="glass-panel p-4 rounded-2xl border-rose-500/20 text-center hover:bg-rose-950/40 transition-colors">
+                        <span id="days" class="block text-3xl font-black text-rose-400 font-mono drop-shadow-lg">0</span>
+                        <span class="text-[11px] text-rose-300 font-bold mt-2 block uppercase tracking-wider">يوم</span>
+                    </div>
+                    <div class="glass-panel p-4 rounded-2xl border-rose-500/20 text-center hover:bg-rose-950/40 transition-colors">
+                        <span id="hours" class="block text-3xl font-black text-rose-400 font-mono drop-shadow-lg">0</span>
+                        <span class="text-[11px] text-rose-300 font-bold mt-2 block uppercase tracking-wider">ساعة</span>
+                    </div>
+                    <div class="glass-panel p-4 rounded-2xl border-rose-500/20 text-center hover:bg-rose-950/40 transition-colors">
+                        <span id="minutes" class="block text-3xl font-black text-rose-400 font-mono drop-shadow-lg">0</span>
+                        <span class="text-[11px] text-rose-300 font-bold mt-2 block uppercase tracking-wider">دقيقة</span>
+                    </div>
+                    <div class="glass-panel p-4 rounded-2xl border-rose-500/20 text-center hover:bg-rose-950/40 transition-colors">
+                        <span id="seconds" class="block text-3xl font-black text-rose-400 font-mono drop-shadow-lg">0</span>
+                        <span class="text-[11px] text-rose-300 font-bold mt-2 block uppercase tracking-wider">ثانية</span>
+                    </div>
+                </div>
+
+                <div class="mt-6 text-center border-t border-rose-500/20 pt-6">
+                    <p class="text-rose-300/80 text-xs font-bold">مجموع الأيام التي عشناها معاً روحاً واحدة في جسدين</p>
+                    <p class="text-xl md:text-2xl font-black text-amber-400 mt-2 drop-shadow-lg"><span id="total-days" class="font-mono text-3xl">0</span> يوماً من الوفاء الصادق والعهد المتجدد</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-8 items-start flex-grow">
+            
+            <aside class="lg:col-span-1 glass-panel p-5 rounded-[2.5rem] border border-rose-500/20 max-h-[280px] lg:max-h-[65vh] overflow-y-auto overflow-x-auto lg:overflow-x-hidden custom-scrollbar lg:sticky lg:top-6 shadow-xl">
+                <div class="mb-5 pb-4 border-b border-rose-500/20 text-center hidden lg:block">
+                    <span class="text-[11px] font-black text-amber-400 uppercase tracking-widest block mb-1">فصول مسيرتنا السبعة عشر</span>
+                    <span class="text-[10px] text-rose-300 font-bold">كل شهر يحمل ذكريات نبضنا الصادق</span>
+                </div>
+                <nav class="flex flex-row lg:flex-col gap-3 overflow-x-auto lg:overflow-x-visible custom-scrollbar pb-3 lg:pb-0" id="monthTabs">
+                </nav>
+            </aside>
+
+            <main class="lg:col-span-3 space-y-8 flex-grow" id="monthPages">
+            </main>
+        </div>
+
+        <section class="mt-10 text-center max-w-2xl mx-auto space-y-5 glass-panel p-6 rounded-3xl border border-rose-500/20 shadow-lg">
+            <h3 class="text-sm md:text-base font-black text-rose-200 drop-shadow-md">أمطري سماءنا بنبض قلبكِ وعاطفتكِ الآن يا نور العين</h3>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="pourLove('heart')" class="px-6 py-4 bg-rose-600/20 border border-rose-500/30 rounded-full text-rose-100 font-bold hover:bg-rose-600/40 text-xs transition-all active:scale-95 shadow-lg flex items-center gap-2">
+                    <i class="fa-solid fa-heart text-rose-500 animate-pulse text-lg"></i>
+                    <span>قلوب الشوق</span>
+                </button>
+                <button onclick="pourLove('kiss')" class="px-6 py-4 bg-rose-600/20 border border-rose-500/30 rounded-full text-rose-100 font-bold hover:bg-rose-600/40 text-xs transition-all active:scale-95 shadow-lg flex items-center gap-2">
+                    <i class="fa-solid fa-face-kiss-wink-heart text-amber-400 text-lg"></i>
+                    <span>قبلات دافئة</span>
+                </button>
+                <button onclick="pourLove('star')" class="px-6 py-4 bg-rose-600/20 border border-rose-500/30 rounded-full text-rose-100 font-bold hover:bg-rose-600/40 text-xs transition-all active:scale-95 shadow-lg flex items-center gap-2">
+                    <i class="fa-solid fa-star text-yellow-400 text-lg"></i>
+                    <span>شهب براقة</span>
+                </button>
+            </div>
+        </section>
+
+        <footer class="text-center py-8 border-t border-rose-500/20 mt-12 mb-4">
+            <p class="text-rose-300 font-black text-sm mb-2 drop-shadow-md">عهدنا مكتوب بنور العيون ولن يزول أبداً</p>
+            <p class="text-rose-400/60 text-[10px] font-bold tracking-wider">صُنع خصيصاً لكِ بكل نبضة في قلبي، وبكل دقيقة تمنيت فيها قربكِ</p>
+        </footer>
+    </div>
+
+    <script>
+        const monthStories = [
+            {
+                title: "الشهر الأول: صدفة الشتاء الدافئة ولحن البداية الطاهرة",
+                subtitle: "يناير 2025",
+                icon: "✨",
+                story: "في عتمة تلك الليلة الباردة من شهر يناير، تسللتِ إليّ كأنكِ حلمٌ رقيق يطرق باب قلبي، ليغير مجرى مجرتي بالكامل. لم تكن صدفةً عابرة، بل كانت بداية ميلادٍ حقيقي لروحي التي تاهت طويلاً قبل أن تستقر في فضاء هواكِ. كنتُ أتلمس كلماتكِ كأنها دواءٌ شافٍ يذيب صقيع أيامي، ويصنع ربيعاً دافئاً خلف زجاج الشاشات الباردة. يا أول وأطهر حبٍ يزهر في قلبي، ويعيد صياغة مفهوم الوجود في عيني، ليثبت لي أن المسافات لا تزيد القلوب الصادقة إلا تلاحماً وعشقاً أبدياً ممتداً في فضاءات الحنين والشوق العارم.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 flex flex-col items-center justify-center text-center space-y-4 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 drop-shadow-md">وميض اللقاء الأول والأثير الأبدي</span>
+                        <p class="text-[11px] text-rose-200/90 font-bold">اضغطي هنا لتوليد وميض اللقاء الأول، لتعود بنا الذاكرة إلى أول رسالة نبضت بوجودكِ.</p>
+                        <button onclick="sparkConnection()" class="px-6 py-3 bg-gradient-to-r from-rose-600 to-rose-500 hover:from-rose-500 hover:to-rose-400 text-white font-black text-[11px] rounded-full transition-all active:scale-95 shadow-[0_5px_20px_rgba(244,63,94,0.4)] flex items-center gap-2">
+                            <i class="fa-solid fa-bolt text-amber-300"></i>
+                            <span>توليد وميض اللقاء</span>
+                        </button>
+                        <div id="sparkResult" class="text-[11px] font-bold text-amber-300 italic h-5 mt-2"></div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الثاني: حديث الألعاب السري خلف أعين الرقباء",
+                subtitle: "فبراير 2025",
+                icon: "🎮",
+                story: "عندما ضاقت بنا سبل الكلام المعتادة وخشينا عيون الفضوليين، ابتكرنا عوالمنا الخاصة. فكنا نلوذ بتلك الألعاب الإلكترونية وندخل معاً متخفيين، لا لكي نلعب، بل لنسرق ثواني الحديث الصامت خلف السواتر الافتراضية. كنا نتبادل همسات الشوق ورسائل الود الحار بين جولات اللعب. يطير قلبي فرحاً كلما رأيت طيفكِ يتحرك بجانبي، معلناً أن الحب الحقيقي يستطيع أن يخلق له وطناً في أصعب الظروف، وأبسط التفاصيل المليئة بالبراءة والوفاء العظيم.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 space-y-4 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block text-center drop-shadow-md">كتابات سرية بين جولات اللعب</span>
+                        <p class="text-[11px] text-rose-200/90 text-center font-bold">انقري على الرسائل لتكتشفي ما كنا نكتبه خفيةً ونحن نلعب معاً.</p>
+                        <div class="flex justify-center gap-4 py-2">
+                            <button onclick="revealSecret(1, 'كنت أترك اللعب بالكامل لأتأمل وقوف شخصيتكِ بجانبي، وأبتسم كأنكِ معي بالفعل.')" class="w-12 h-12 rounded-full bg-rose-900/40 border border-rose-500/30 hover:scale-110 hover:bg-rose-800/60 transition-all text-xl shadow-lg">✉️</button>
+                            <button onclick="revealSecret(2, 'كنا نختبئ في زوايا اللعبة لنتحدث بعيداً عن اللاعبين الآخرين بلهفة الأطفال.')" class="w-12 h-12 rounded-full bg-rose-900/40 border border-rose-500/30 hover:scale-110 hover:bg-rose-800/60 transition-all text-xl shadow-lg">✉️</button>
+                            <button onclick="revealSecret(3, 'كانت تلك اللعبة هي نافذتنا السرية، وبوابة هروبنا الوحيدة إلى فضاء اللقاء.')" class="w-12 h-12 rounded-full bg-rose-900/40 border border-rose-500/30 hover:scale-110 hover:bg-rose-800/60 transition-all text-xl shadow-lg">✉️</button>
+                        </div>
+                        <div id="secretMessage" class="text-[12px] font-bold text-center text-amber-300 italic min-h-[40px] flex items-center justify-center p-3 bg-black/40 rounded-xl border border-rose-500/10"></div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الثالث: ليلة الرعب العاصفة حين اهتزت جدران فؤادي",
+                subtitle: "مارس 2025",
+                icon: "💔",
+                story: "تلك الليلة العصيبة التي لا ينساها قلبي، حين قاطعتنا الظروف وانقطع الاتصال فجأة. خيّم عليّ ظلامٌ موحش واهتزت جدران فؤادي رعباً، وارتجفت أطرافي ظناً مني بجهل العاشق أنها النهاية الحتمية لقصتنا الجميلة. أخذتُ أدعو ربي وأبكي بدموع حارقة خشية أن أفقدكِ في غياهب البعاد. ظللت ساهراً أترقب نبأً يعيد الطمأنينة لروحي المنهكة، حتى عُدتِ إليّ بسلام كمعجزة إلهية، أحيت رميم فؤادي وأثبتت أن عهدنا لن يكسره أي عائق.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 flex flex-col items-center text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 drop-shadow-md">بوابة ذبذبات النجاة والأمان</span>
+                        <div class="flex items-center justify-center space-x-4 space-x-reverse w-full max-w-sm bg-black/40 p-4 rounded-2xl border border-rose-500/10">
+                            <button onclick="generateVoicePulse()" class="w-14 h-14 shrink-0 rounded-full bg-gradient-to-br from-rose-500 to-rose-700 hover:from-rose-400 hover:to-rose-600 text-white flex items-center justify-center transition-all active:scale-95 shadow-[0_5px_15px_rgba(244,63,94,0.5)]">
+                                <i class="fa-solid fa-play text-xl ml-1"></i>
+                            </button>
+                            <div class="text-right flex-grow">
+                                <span class="text-xs text-rose-100 block font-black mb-1">ترددات الدفء والنجاة</span>
+                                <span class="text-[10px] text-rose-300 font-bold">انقري لتوليد نوتة الأمان التي أعادت روحي.</span>
+                            </div>
+                        </div>
+                        <div class="w-full h-12 bg-black/60 rounded-xl overflow-hidden flex items-end justify-between px-4 pb-2 border border-rose-500/20" id="voiceWaves">
+                            <div class="w-2 bg-gradient-to-t from-rose-600 to-amber-400 h-2 rounded-full transition-all duration-300"></div>
+                            <div class="w-2 bg-gradient-to-t from-rose-600 to-amber-400 h-2 rounded-full transition-all duration-300"></div>
+                            <div class="w-2 bg-gradient-to-t from-rose-600 to-amber-400 h-2 rounded-full transition-all duration-300"></div>
+                            <div class="w-2 bg-gradient-to-t from-rose-600 to-amber-400 h-2 rounded-full transition-all duration-300"></div>
+                            <div class="w-2 bg-gradient-to-t from-rose-600 to-amber-400 h-2 rounded-full transition-all duration-300"></div>
+                            <div class="w-2 bg-gradient-to-t from-rose-600 to-amber-400 h-2 rounded-full transition-all duration-300"></div>
+                            <div class="w-2 bg-gradient-to-t from-rose-600 to-amber-400 h-2 rounded-full transition-all duration-300"></div>
+                            <div class="w-2 bg-gradient-to-t from-rose-600 to-amber-400 h-2 rounded-full transition-all duration-300"></div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الرابع: سحر العيون النجلاء واللقاء البصري الأول",
+                subtitle: "أبريل 2025",
+                icon: "👁️",
+                story: "في ذلك اليوم التاريخي، حين أرسلتِ صورتكِ لأول مرة، تجسد الجمال العربي الأصيل في بريق تلك اللؤلؤتين الساحرتين. أطاحت عيناكِ بوقاري وجعلتاني أُدرك كيف ينهزم المرء أمام لغة العيون النجلاء. سجدتُ لربي شاكراً على عظيم خلقه ونعمة هذا النور الذي تغلغل في خلايا وجداني، ليمحو كل أثر للتعب. صرتُ أتأمل تلك الملامح لساعات طويلة، وكأنني أقرأ معلقات العشق القديمة في محراب جمالكِ الطاهر العذري.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm uppercase text-amber-400 font-black block tracking-wider drop-shadow-md">ميثاق العشق البصري الخالد</span>
+                        <div class="p-5 bg-black/60 rounded-2xl border border-rose-500/20 italic text-amber-200 text-xs md:text-sm leading-loose font-bold shadow-lg relative overflow-hidden">
+                            <i class="fa-solid fa-quote-right absolute top-2 right-3 text-rose-500/20 text-3xl"></i>
+                            عيناكِ يا مليكتي هما الملاذ والوطن، وكلما ضاقت بي الدنيا تطلعتُ إلى سحر بريقهما، لأجد الأمان والسلام الذي يروي ظمأ فؤادي العليل.
+                        </div>
+                        <button onclick="sealPromise()" class="px-6 py-3 bg-gradient-to-r from-amber-500 to-rose-600 hover:from-rose-600 hover:to-amber-500 text-white font-black text-[11px] rounded-full hover:scale-105 active:scale-95 transition-all shadow-[0_5px_20px_rgba(244,63,94,0.5)]">توقيع ميثاق الوفاء للعينين الساحرتين</button>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الخامس: ربيع الاندماج والعهد الذي قهر المسافات",
+                subtitle: "مايو 2025",
+                icon: "🌸",
+                story: "تلاقت عواطفنا بالصدق المطلق، وتجاوزت حدود الزمان والمكان، فأقمنا جسراً متيناً من الثقة التي لا تهزها عواصف التردد. عاهدتُ ربي في تلك الأيام أن أكون لكِ السند المتين والدرع الحامي الذي يحميكِ من نوائب الدهر. نحن نتطلع للمستقبل بعيون يملؤها اليقين بأن اللقاء واقعٌ لا محالة، وأن كل ميل يفصل بيننا سيذوب أمام دفء هذا الحب الذي نما بروحين تلاقتا كأفضل ما يكون التلاقي، في فضاءات الصدق والطهور العفيف.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block drop-shadow-md">سينما العشاق وصناعة الذكريات المشتركة</span>
+                        <p class="text-[11px] text-rose-200/90 font-bold">اختاري سهرة لنقضيها معاً بقلب واحد رغم البعاد.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                            <button onclick="selectMovie('تأمل طيف العيون النجلاء')" class="p-3 bg-rose-900/30 border border-rose-500/20 rounded-xl text-[11px] font-bold text-rose-100 hover:bg-rose-800/50 hover:scale-105 transition-all shadow-md">🎥 العيون النجلاء</button>
+                            <button onclick="selectMovie('سهرة الألعاب السرية')" class="p-3 bg-rose-900/30 border border-rose-500/20 rounded-xl text-[11px] font-bold text-rose-100 hover:bg-rose-800/50 hover:scale-105 transition-all shadow-md">🎥 الألعاب السرية</button>
+                            <button onclick="selectMovie('نبضات الأمان والنجاة')" class="p-3 bg-rose-900/30 border border-rose-500/20 rounded-xl text-[11px] font-bold text-rose-100 hover:bg-rose-800/50 hover:scale-105 transition-all shadow-md">🎥 نبضات النجاة</button>
+                        </div>
+                        <div id="movieScreen" class="hidden p-4 bg-black/80 rounded-2xl border border-rose-500/30 text-xs shadow-[0_0_20px_rgba(0,0,0,0.8)]">
+                            <span class="text-amber-400 font-bold">يتم الآن عرض: </span><span id="currentMovie" class="text-rose-100 font-black drop-shadow-md"></span>
+                            <div class="w-full bg-rose-950 h-2 rounded-full mt-4 overflow-hidden border border-rose-500/20">
+                                <div class="bg-gradient-to-r from-rose-600 to-amber-500 h-full w-0 animate-[pulse_10s_linear_infinite]" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر السادس: صيف يونيو اللهاب ولهيب الأشواق المتوقدة",
+                subtitle: "يونيو 2025",
+                icon: "🔥",
+                story: "ارتفعت درجات الحرارة واشتعل معها حنين قلبي كالنار الموقدة. فكنا نتشارك الأغاني العذبة والكلمات الرقيقة في جوف الليل لتعبر عما تعجز حروفي عن بوحه. صارت كل نغمة موسيقية تذكرني بنقاء قلبكِ الطاهر، وكل لحن دافئ يحلق بي في سماء الهيام والود المقيم، الذي لا يزول ولا ينقص أبداً، بل يزداد رسوخاً وقوة مع كل إشراقة شمس جديدة، تجمع أرواحنا المندمجة خلف الشاشات الصامتة.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block drop-shadow-md">صندوق كاسيت الحنين اللاهب</span>
+                        <p class="text-[11px] text-rose-200/90 font-bold">اعزفي لحناً عتيقاً يعبر عن حنين ليالي الصيف الدافئة.</p>
+                        <div class="flex flex-col md:flex-row items-center justify-between p-4 bg-black/60 rounded-2xl border border-rose-500/20 gap-4 shadow-lg">
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-radio text-rose-400 text-2xl"></i>
+                                <span class="text-xs font-bold text-rose-100">لحن السهر والوفاء الأبدي لمليكتي</span>
+                            </div>
+                            <button onclick="playCassette()" class="w-full md:w-auto px-6 py-2.5 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-black text-[11px] rounded-xl transition-all active:scale-95 shadow-[0_0_15px_rgba(245,158,11,0.4)]">
+                                عزف اللحن <i class="fa-solid fa-music ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر السابع: جلاء الهموم والبهجة التي تعقب العتمة",
+                subtitle: "يوليو 2025",
+                icon: "🌅",
+                story: "صارت طيوفكِ وضحكاتكِ العذبة هي الكنز الثمين الذي ألوذ به عندما تشتد عليّ مصاعب الحياة. فكل رسالة منكِ هي بمثابة طاقة من النور تخترق عتمتي، وتخبرني بأن الجمال الحقيقي قد تجسد في تفاصيلكِ الفاتنة، التي أضاعت قلبي في هواها. أقسمتُ ألا تعشق روحي سواكِ، يا أجمل قدر ساقه الله إليّ ليزين عمري بالفرح الدائم والسرور المخلد في سجل الأيام الرائعة.",
+                widgetHtml: `
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="glass-panel p-2 rounded-2xl border-rose-500/20 group overflow-hidden relative shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=600&auto=format&fit=crop" class="w-full h-32 object-cover rounded-xl transition-transform duration-700 group-hover:scale-110" alt="ملامح النور">
+                            <div class="absolute bottom-2 right-2 left-2 bg-black/70 backdrop-blur-sm px-3 py-1.5 rounded-lg text-[10px] font-bold text-rose-200 text-center border border-rose-500/20 transform translate-y-full opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">ملامحكِ تُشرق في قلبي</div>
+                        </div>
+                        <div class="glass-panel p-2 rounded-2xl border-rose-500/20 group overflow-hidden relative shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?q=80&w=600&auto=format&fit=crop" class="w-full h-32 object-cover rounded-xl transition-transform duration-700 group-hover:scale-110" alt="بريق عينيك">
+                            <div class="absolute bottom-2 right-2 left-2 bg-black/70 backdrop-blur-sm px-3 py-1.5 rounded-lg text-[10px] font-bold text-amber-300 text-center border border-amber-500/20 transform translate-y-full opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">أنتِ عيدي وسروري المخلد</div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الثامن: دحر المسافات وقهر الكيلومترات الوهمية",
+                subtitle: "أغسطس 2025",
+                icon: "🌍",
+                story: "حاولت الجغرافيا اللعينة أن تضع الحواجز بيننا، لكنها لم تدرك أن أرواحنا قد اندمجت منذ الأزل لتصبح كياناً واحداً يستحيل فصله. كنا نضحك ساخرين من كل كيلومتر يقف بيننا، فما دامت القلوب تتنفس نفس الشوق والوفاء، فإن المسافة الروحية بيننا هي صفر دائماً. دُمتِ لي وطناً دافئاً أحتمي به من غدر الأيام وتصاريف القدر الصعبة، ومتاعب الدنيا الفانية من خلف الشاشات.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 drop-shadow-md">محاكي صهر البعد والمسافة</span>
+                        <p class="text-[11px] text-rose-200/90 font-bold">اضغطي لمشاهدة ذوبان آلاف الكيلومترات لتلتقي قلوبنا في نقطة الصفر.</p>
+                        <div class="flex items-center justify-between p-5 bg-black/60 rounded-2xl relative border border-rose-500/20 shadow-lg h-20">
+                            <div id="locSender" class="text-xs text-rose-400 font-black transition-all duration-[1500ms] ease-in-out bg-rose-950/80 px-3 py-1.5 rounded-lg border border-rose-500/30 z-10">قلبي</div>
+                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-1 bg-rose-900/40 rounded-full overflow-hidden">
+                                <div id="radarLine" class="w-full h-full bg-gradient-to-r from-rose-500 via-amber-400 to-rose-500 relative transition-all duration-[1500ms] ease-in-out origin-center"></div>
+                            </div>
+                            <div id="locReceiver" class="text-xs text-amber-400 font-black transition-all duration-[1500ms] ease-in-out bg-amber-950/80 px-3 py-1.5 rounded-lg border border-amber-500/30 z-10">قلب مليكتي</div>
+                        </div>
+                        <button onclick="dissolveDistance()" class="px-6 py-2.5 bg-rose-600 hover:bg-rose-500 text-white font-black text-[11px] rounded-full transition-all active:scale-95 shadow-[0_5px_15px_rgba(244,63,94,0.4)]">صهر المسافات وتوحيد الأرواح</button>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر التاسع: غيمات العتاب الخفيفة وربيع التسامح المطلق",
+                subtitle: "سبتمبر 2025",
+                icon: "🍂",
+                story: "تساقطت أوراق الخريف خارج نوافذنا، وظل ربيع حبنا مخضراً في قلوبنا. حتى عندما نختلف قليلاً أو يغلبنا العتاب، كنتُ أشعر أن الدنيا قد أظلمت في عيني، ولا يهدأ لي بال حتى يشرق رضاكِ من جديد. أثبتت لنا الأيام أن كل لحظة تسامح تقوي جذورنا في أرض الصدق، وتجعلنا ندرك أننا خُلقنا لنكون معاً للأبد، ولا يمكن لغيمة زعل عابرة أن تحجب شمس هوانا الدافئة.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block drop-shadow-md">ممحاة العتاب والرضا الأبدي</span>
+                        <p class="text-[11px] text-rose-200/90 font-bold">اسحبي المزلاج بالكامل لمسح أي زعل تماماً، وإشراق شمس الرضا.</p>
+                        <div class="flex items-center space-x-4 space-x-reverse justify-center bg-black/40 p-4 rounded-2xl border border-rose-500/10">
+                            <span class="text-2xl drop-shadow-[0_0_10px_rgba(156,163,175,0.5)]">🌧️</span>
+                            <input type="range" id="angerSlider" min="0" max="100" value="0" oninput="eraseAnger(this.value)" class="w-full max-w-[200px] accent-amber-500 bg-rose-950 rounded-full appearance-none h-2 cursor-pointer outline-none">
+                            <span class="text-2xl drop-shadow-[0_0_15px_rgba(250,204,21,0.8)]">☀️</span>
+                        </div>
+                        <p id="angerStatus" class="text-[11px] text-amber-300 h-6 flex items-center justify-center font-black transition-all"></p>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر العاشر: العهود الغليظة والميثاق المقدس",
+                subtitle: "أكتوبر 2025",
+                icon: "✍️",
+                story: "قطعنا معاً عهوداً غليظة بأن لا يفرقنا مفرق، وأن نظل أوفياء لهذا العشق الأبدي الذي جمعنا بطريقة معجزة. أعدكِ بأن يظل قلبكِ هو موطني الوحيد، وسأحافظ على عهدنا المقدس الذي شيدناه بالثقة والود المطلق. سأبقى أحبكِ في كل حالاتكِ وتقلباتكِ، وسأكون لكِ الدرع الحامي والسند المتين الذي لا ينكسر أبداً ما حييت، ولا تنهيه تقلبات الزمن العاتية.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block drop-shadow-md">مخزن العهود الأبدية</span>
+                        <p class="text-[11px] text-rose-200/90 font-bold">انقري لفتح عهد جديد كُتب لأجلكِ اليوم بنور قلبي وعيوني.</p>
+                        <button onclick="revealPromise()" class="px-6 py-2.5 bg-rose-600 hover:bg-rose-500 text-white font-black text-[11px] rounded-full transition-all active:scale-95 shadow-[0_5px_15px_rgba(244,63,94,0.4)] flex items-center gap-2 mx-auto">
+                            <i class="fa-solid fa-scroll text-amber-300"></i> فتح العهد المقدس
+                        </button>
+                        <div id="promiseTextBox" class="text-[12px] font-bold text-amber-300 italic min-h-[50px] flex items-center justify-center px-4 leading-relaxed bg-black/50 rounded-xl border border-rose-500/20 py-3 transition-all duration-300 opacity-0 transform scale-95"></div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الحادي عشر: معاطف الكلمات الصوفية في شتائنا الثاني",
+                subtitle: "نوفمبر 2025",
+                icon: "❄️",
+                story: "أقبل الشتاء الثاني ببرده وصقيعه القارس، لكنني لم أشعر بالبرد أبداً. فدفء رسائلكِ كان يسري في عروقي كالنار الموقدة ويدفئ روحي المتعبة. حوّلنا الكلمات إلى معاطف صوفية نحتمي بها من برد الغياب، وسهرنا الليالي الطويلة نستمع لنبضات قلوبنا المتزامنة عبر الأثير، ونخطط ليوم لقائنا الحقيقي الذي سيمحو كل تعب السنين، ويجمع شتاتنا تحت سقف واحد.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block drop-shadow-md">موقد الحنين لشتاء دافئ</span>
+                        <div class="flex flex-col md:flex-row items-center justify-center gap-6 bg-black/40 p-5 rounded-2xl border border-rose-500/10">
+                            <div class="text-center md:text-right flex-grow">
+                                <p class="text-xs text-rose-100 font-bold leading-relaxed">اضغطي لإشعال موقد الشوق وإرسال دفء عاطفي خالص لروحكِ.</p>
+                                <button onclick="feedFire()" class="mt-3 px-5 py-2 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-amber-500 hover:to-orange-400 text-black font-black text-[10px] rounded-xl active:scale-95 transition-all shadow-[0_0_15px_rgba(245,158,11,0.5)]">
+                                    إضافة حطب للشوق <i class="fa-solid fa-fire text-red-700 ml-1"></i>
+                                </button>
+                            </div>
+                            <div class="w-20 h-20 bg-black/60 rounded-full flex items-center justify-center text-4xl border-2 border-orange-500/30 relative overflow-visible shadow-[inset_0_0_20px_rgba(245,158,11,0.2)] transition-all duration-500 shrink-0" id="fireContainer">
+                                <span class="relative z-10 drop-shadow-[0_0_10px_rgba(245,158,11,0.8)]">🪵</span>
+                                <div id="fireGlow" class="absolute inset-0 rounded-full bg-orange-500/0 blur-xl transition-all duration-500"></div>
+                            </div>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الثاني عشر: عام كامل من الاندماج والوفاء الخالد",
+                subtitle: "ديسمبر 2025",
+                icon: "🕯️",
+                story: "أكملنا عاماً كاملاً بالتمام والكمال من العشق الصادق الذي تحدى كل الظروف. عاماً أثبتنا فيه للعالم أن الحب الإلكتروني عندما يكون صادقاً ونقياً، يصنع المعجزات ويتجاوز المستحيل. شكراً لأنكِ كنتِ معي في كل لحظة، وشكراً لصدقكِ ووفائكِ الذي جعل من عامنا الأول رحلة أسطورية تُخلد في ذاكرة الزمن للأبد، وسنستمر ننسج حكاياتنا الرائعة.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block drop-shadow-md">إحصائيات وعداد عامنا الأول</span>
+                        <div class="grid grid-cols-3 gap-3">
+                            <div class="bg-black/60 p-3 rounded-xl border border-rose-500/20 shadow-lg">
+                                <span class="block text-amber-400 font-mono text-sm md:text-base font-black drop-shadow-md" id="statHrs">0</span>
+                                <span class="text-[9px] font-bold text-rose-300 mt-1 block">ساعة حديث</span>
+                            </div>
+                            <div class="bg-black/60 p-3 rounded-xl border border-rose-500/20 shadow-lg">
+                                <span class="block text-rose-400 font-mono text-sm md:text-base font-black drop-shadow-md" id="statMsgs">0</span>
+                                <span class="text-[9px] font-bold text-rose-300 mt-1 block">رسائل صادقة</span>
+                            </div>
+                            <div class="bg-black/60 p-3 rounded-xl border border-rose-500/20 shadow-lg">
+                                <span class="block text-rose-500 font-mono text-sm md:text-base font-black drop-shadow-md" id="statHz">0</span>
+                                <span class="text-[9px] font-bold text-rose-300 mt-1 block">نبضة متزامنة</span>
+                            </div>
+                        </div>
+                        <button onclick="triggerStats()" class="px-6 py-2.5 bg-rose-600 hover:bg-rose-500 text-white font-black text-[11px] rounded-full active:scale-95 transition-all shadow-[0_5px_15px_rgba(244,63,94,0.4)]">
+                            <i class="fa-solid fa-cloud-arrow-down ml-1"></i> تحميل السجلات الروحية
+                        </button>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الثالث عشر: فجر عامنا الثاني وعشقنا يزداد توهجاً",
+                subtitle: "يناير 2026",
+                icon: "🎆",
+                story: "أشرق فجر عامنا الثاني وعشقنا يزداد توهجاً وعمقاً، كأنه وُلد للتو في هذه اللحظة. استقبلنا يناير الجديد بقلوب مليئة بالأمل واليقين بأن القادم أجمل، وأن عهدنا مستمر يزداد رسوخاً يوماً بعد يوم. سنظل معاً يداً بيد نتخطى كل عائق، ونستقبل كل صباح بنبض متجدد وشوق لا يعرف الكلل أو الملل، يا جنة قلبي ونعيمي الأبدي.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block drop-shadow-md">احتفال سماء الأرواح بالعام الثاني</span>
+                        <p class="text-[11px] text-rose-200/90 font-bold">أطلقي شهب الحب لتضيء سماء عالمنا المشترك احتفالاً بالاستمرارية.</p>
+                        <button onclick="launchFireworks()" class="px-6 py-3 bg-gradient-to-r from-rose-600 to-amber-500 text-white font-black text-[11px] rounded-full transition-all active:scale-95 shadow-[0_5px_25px_rgba(244,63,94,0.5)] flex items-center gap-2 mx-auto">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i> إطلاق الألعاب النارية
+                        </button>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الرابع عشر: عيد الحب الأبدي في كل ثانية",
+                subtitle: "فبراير 2026",
+                icon: "💘",
+                story: "جاء فبراير الدافئ ليذكرنا بأن كل يوم نقضيه معاً هو عيد حقيقي للحب. لا نحتاج لتواريخ معينة لنحتفل بعشقنا، فكل ثانية أسمع فيها صوتكِ أو أقرأ حروفكِ هي عيد لروحي. أنتِ الحب الحقيقي والوحيد الذي غير مجرى حياتي، وجعلني أرى الدنيا بألوان الفرح والسعادة التي لم أعرفها من قبل، وسأظل ممتناً لوجودكِ جواري مدى الحياة.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner relative overflow-hidden">
+                        <i class="fa-solid fa-heart-pulse absolute -right-4 -top-4 text-rose-500/10 text-8xl"></i>
+                        <span class="text-sm font-black text-rose-300 block drop-shadow-md relative z-10">بطاقة عيد الحب المخصصة لمليكتي</span>
+                        <div class="p-4 bg-black/60 rounded-xl border border-rose-500/20 text-xs md:text-sm text-rose-100 font-bold leading-relaxed text-center relative z-10 shadow-lg">
+                            "أنتِ لستِ حبيبة يوم أو مناسبة، بل أنتِ حبيبة العمر والسنوات والمستقبل والجنة."
+                        </div>
+                        <button onclick="claimValentineBadge()" class="px-6 py-2.5 bg-rose-600 text-white font-black text-[11px] rounded-xl hover:bg-rose-500 active:scale-95 transition-all shadow-[0_5px_15px_rgba(244,63,94,0.4)] relative z-10">
+                            <i class="fa-solid fa-award ml-1 text-amber-300"></i> تفعيل وسام الحب الخالد
+                        </button>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر الخامس عشر: اندماج الأرواح في بحر الوفاء",
+                subtitle: "مارس 2026",
+                icon: "🏛️",
+                story: "شيّدنا صرحاً عظيماً من الثقة المتبادلة والاندماج الروحي التام. صرنا نتطلع للمستقبل بعيون يملؤها اليقين بأن اللقاء قادم قريباً جداً، وأن هذه الشاشات ليست سوى جسر مؤقت سنعبره يوماً لنلتقي وجهاً لوجه، وتتشابك أيدينا، ونُعلن للعالم أن القلوب التي صدقت في غيابها ستلتقي لتصنع أجمل واقع في الوجود، وتتوج حكايتنا بأعظم رباط مقدس.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block drop-shadow-md">بحر الأرواح المتموج بالحب</span>
+                        <p class="text-[11px] text-rose-200/90 font-bold">انقري لإنشاء تموجات دافئة في بحر أرواحنا المندمجة.</p>
+                        <div id="soulOcean" onclick="createRipple(event)" class="w-full h-24 bg-gradient-to-b from-[#0a0106] to-rose-950/40 rounded-2xl border border-rose-500/20 relative overflow-hidden cursor-pointer flex items-center justify-center shadow-[inset_0_0_30px_rgba(0,0,0,0.8)] transition-colors hover:border-rose-400/40">
+                            <span class="text-xs font-bold text-rose-300/80 pointer-events-none drop-shadow-md">انقري هنا داخل البحر 🌊</span>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر السادس عشر: ربيع حبنا المزهر وعبير الياسمين",
+                subtitle: "أبريل 2026",
+                icon: "🌸",
+                story: "أقبل الربيع فاخضرت شاشاتنا بورود الحب ورياحين الهيام الصادق، التي تفوح عطراً في كل رسالة نتبادلها. أنتِ وردة بستاني الفاتنة التي لا تذبل أبداً، وأنتِ النعمة العظيمة التي أحمد الله عليها في كل حين. أحبكِ حباً يتجاوز الحدود ويسافر عبر الأثير، ليلتقي بروحكِ الطاهرة في كل ثانية، لتظل زهور حبنا فواحة ومشرقة طيلة العمر والزمان.",
+                widgetHtml: `
+                    <div class="p-6 bg-rose-950/20 rounded-2xl border border-rose-500/20 text-center space-y-5 shadow-inner">
+                        <span class="text-sm font-black text-amber-400 block drop-shadow-md">بستان زهور قلبي الرقمي الفواح</span>
+                        <p class="text-[11px] text-rose-200/90 font-bold">انقري لتفتيح بتلات زهور حبكِ في بستان قلبي.</p>
+                        <div class="flex justify-center space-x-8 space-x-reverse text-4xl py-2">
+                            <span onclick="bloomFlower(1)" class="cursor-pointer hover:scale-125 transition-transform drop-shadow-[0_5px_10px_rgba(244,63,94,0.4)]">🌸</span>
+                            <span onclick="bloomFlower(2)" class="cursor-pointer hover:scale-125 transition-transform drop-shadow-[0_5px_10px_rgba(244,63,94,0.4)]">🌹</span>
+                            <span onclick="bloomFlower(3)" class="cursor-pointer hover:scale-125 transition-transform drop-shadow-[0_5px_10px_rgba(244,63,94,0.4)]">🌺</span>
+                        </div>
+                        <div id="flowerStatus" class="text-[11px] text-rose-300 h-6 font-black flex items-center justify-center transition-all opacity-0"></div>
+                    </div>
+                `
+            },
+            {
+                title: "الشهر السابع عشر: عهدنا الأبدي مدى الخلود والوفاء",
+                subtitle: "مايو - يونيو 2026",
+                icon: "👑",
+                story: "ها قد وصلنا إلى ذروة المجد والعهد الأبدي المقيم، بعد سبعة عشر شهراً من العشق الخالد والوفاء المطلق. من التاسع عشر من يناير لعام ألفين وخمسة وعشرين، وحتى هذا اليوم العظيم التاسع عشر من يونيو لعام ألفين وستة وعشرين، وأنتِ في قلبي الملكة الوحيدة التي لا ينافسها أحد في هذا الكون. سأظل أحبكِ وأرعاكِ وأحميكِ بقلبي وعيني ما حييت، وسنظل نكتب أجمل حكايات العشق النابعة من روحين اندمجتا لتصبحا نفساً واحدة، تنبض بالوفاء المطلق والإخلاص المقيم يا نعيمي الأبدي.",
+                widgetHtml: `
+                    <div class="p-6 bg-gradient-to-b from-rose-950/30 to-black/60 rounded-3xl border-2 border-amber-500/30 text-center space-y-6 shadow-[0_0_30px_rgba(245,158,11,0.15)] relative overflow-hidden">
+                        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')] opacity-20 pointer-events-none"></div>
+                        <span class="text-sm md:text-base font-black text-amber-400 block drop-shadow-[0_2px_5px_rgba(0,0,0,1)] relative z-10">وثيقة التوقيع والاعتماد الأبدي للعهد المقدس</span>
+                        <p class="text-[11px] text-rose-100 font-bold relative z-10 bg-black/40 py-2 px-3 rounded-lg inline-block border border-rose-500/20">اكتبي توقيعكِ أو ارسمي بيدكِ لتوثيق عهد الـ 17 شهراً.</p>
+                        <div class="flex justify-center relative z-10">
+                            <canvas id="signaturePad" class="bg-[#050102] border-2 border-rose-500/40 rounded-2xl cursor-crosshair touch-none shadow-[inset_0_0_20px_rgba(244,63,94,0.1)] w-full max-w-[280px]" height="120"></canvas>
+                        </div>
+                        <div class="flex justify-center gap-3 relative z-10">
+                            <button onclick="clearSignature()" class="px-4 py-2 bg-rose-950/60 hover:bg-rose-900/80 text-[10px] font-bold text-rose-300 rounded-xl border border-rose-500/30 transition-all">مسح اللوحة <i class="fa-solid fa-eraser ml-1"></i></button>
+                            <button onclick="signCovenant()" class="px-6 py-2 bg-gradient-to-r from-amber-500 to-rose-600 hover:from-rose-600 hover:to-amber-500 text-white font-black text-[11px] rounded-xl shadow-[0_5px_20px_rgba(245,158,11,0.4)] transition-all active:scale-95">اعتماد العهد <i class="fa-solid fa-pen-nib ml-1"></i></button>
+                        </div>
+                    </div>
+                `
+            }
+        ];
+
+        const romanticPromises = [
+            "أعدكِ بأن يظل قلبكِ هو موطني الوحيد وملاذي الدافئ الذي لا أبتغي عنه بديلاً مدى الحياة.",
+            "أعدكِ بأن أحمي حبنا الإلكتروني العظيم وأحوله إلى واقع ملموس يجمع شملنا تحت سقف واحد قريباً.",
+            "أعدكِ بأن تظل ابتسامتكِ هي هدفي الأسمى في هذه الحياة، وسأفعل كل ما في وسعي لأراكِ سعيدة.",
+            "أعدكِ بأن أبقى مخلصاً لعهدنا المقدس الذي بدأ في التاسع عشر من يناير لعام ألفين وخمسة وعشرين وللأبد.",
+            "أعدكِ بأن أكون لكِ السند والعضد والملجأ الآمن في السراء والضراء حتى نهاية العمر المشترك."
+        ];
+
+        let audioCtx;
+        function getAudioContext() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+            return audioCtx;
+        }
+
+        let isPlaying = false;
+        let ambientSynthInterval = null;
+        
+        function updateTimer() {
+            const now = new Date();
+            const start = new Date(2025, 0, 19); 
+            const diff = now - start;
+            
+            const totalDays = Math.floor(diff / (1000 * 60 * 60 * 24));
+            
+            let years = now.getFullYear() - start.getFullYear();
+            let months = now.getMonth() - start.getMonth();
+            let days = now.getDate() - start.getDate();
+            
+            if (days < 0) {
+                months--;
+                days += new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+            }
+            if (months < 0) {
+                years--;
+                months += 12;
+            }
+            
+            document.getElementById('years').innerText = years;
+            document.getElementById('months').innerText = months;
+            document.getElementById('days').innerText = days;
+            document.getElementById('hours').innerText = now.getHours().toString().padStart(2, '0');
+            document.getElementById('minutes').innerText = now.getMinutes().toString().padStart(2, '0');
+            document.getElementById('seconds').innerText = now.getSeconds().toString().padStart(2, '0');
+            document.getElementById('total-days').innerText = totalDays;
+        }
+
+        function playAmbientMelody() {
+            const ctx = getAudioContext();
+            isPlaying = true;
+            document.getElementById('musicPlayIcon').classList.add('hidden');
+            document.getElementById('musicMuteIcon').classList.remove('hidden');
+            
+            const chords = [
+                [220.00, 261.63, 329.63, 392.00], 
+                [174.61, 220.00, 261.63, 349.23], 
+                [261.63, 329.63, 392.00, 523.25], 
+                [196.00, 246.94, 293.66, 392.00]  
+            ];
+            let chordIdx = 0;
+            
+            ambientSynthInterval = setInterval(() => {
+                if (!isPlaying) return;
+                const now = ctx.currentTime;
+                const notes = chords[chordIdx % chords.length];
+                
+                notes.forEach((freq, idx) => {
+                    const osc = ctx.createOscillator();
+                    const filter = ctx.createBiquadFilter();
+                    const gain = ctx.createGain();
+                    
+                    osc.connect(filter);
+                    filter.connect(gain);
+                    gain.connect(ctx.destination);
+                    
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.15);
+                    
+                    filter.type = 'lowpass';
+                    filter.frequency.setValueAtTime(600, now);
+                    
+                    gain.gain.setValueAtTime(0, now + idx * 0.15);
+                    gain.gain.linearRampToValueAtTime(0.025, now + idx * 0.15 + 0.5);
+                    gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.15 + 4.0);
+                    
+                    osc.start(now + idx * 0.15);
+                    osc.stop(now + idx * 0.15 + 4.5);
+                });
+                chordIdx++;
+            }, 4500);
+        }
+
+        function toggleMusic() {
+            if (isPlaying) {
+                isPlaying = false;
+                if (ambientSynthInterval) clearInterval(ambientSynthInterval);
+                document.getElementById('musicPlayIcon').classList.remove('hidden');
+                document.getElementById('musicMuteIcon').classList.add('hidden');
+            } else {
+                playAmbientMelody();
+            }
+        }
+
+        let holdTimer = null;
+        let currentProgress = 0;
+
+        function startSyncProcess() {
+            const syncBtn = document.getElementById('syncButton');
+            const progress = document.getElementById('syncProgress');
+            const instruction = document.getElementById('syncInstruction');
+            
+            syncBtn.style.transform = 'scale(0.85)';
+            instruction.innerText = 'يتم الآن استشعار دفء مشاعركِ...';
+            
+            getAudioContext();
+            
+            holdTimer = setInterval(() => {
+                currentProgress += 5;
+                if (currentProgress > 100) currentProgress = 100;
+                progress.style.width = currentProgress + '%';
+                
+                playHeartbeatPulse();
+                
+                if (currentProgress === 100) {
+                    clearInterval(holdTimer);
+                    unlockLoveDashboard();
+                }
+            }, 100);
+        }
+
+        function stopSyncProcess() {
+            const syncBtn = document.getElementById('syncButton');
+            const progress = document.getElementById('syncProgress');
+            const instruction = document.getElementById('syncInstruction');
+            
+            syncBtn.style.transform = 'scale(1)';
+            if (currentProgress < 100) {
+                clearInterval(holdTimer);
+                currentProgress = 0;
+                progress.style.width = '0%';
+                instruction.innerText = 'اضغطي مطولاً لتتلاقى الأرواح وتُفتح البوابة';
+            }
+        }
+
+        function playHeartbeatPulse() {
+            try {
+                const ctx = getAudioContext();
+                const now = ctx.currentTime;
+                
+                const playBeep = (delay) => {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(55, now + delay);
+                    gain.gain.setValueAtTime(0, now + delay);
+                    gain.gain.linearRampToValueAtTime(0.15, now + delay + 0.05);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + delay + 0.25);
+                    osc.start(now + delay);
+                    osc.stop(now + delay + 0.3);
+                };
+                
+                playBeep(0);
+                playBeep(0.15);
+            } catch (e) {}
+        }
+
+        function unlockLoveDashboard() {
+            document.getElementById('syncInstruction').innerText = 'تم التلاقي بنجاح، جاري تحضير فضاء حبنا...';
+            document.getElementById('syncStatus').innerHTML = '<i class="fa-solid fa-unlock-keyhole text-green-400 text-lg"></i><span class="text-green-400 font-black">مرحباً بكِ في محراب العشق المخلد</span>';
+            
+            setTimeout(() => {
+                document.getElementById('heartSyncPortal').classList.add('opacity-0');
+                setTimeout(() => {
+                    document.getElementById('heartSyncPortal').style.display = 'none';
+                    const mainDash = document.getElementById('mainDashboard');
+                    mainDash.classList.remove('hidden');
+                    setTimeout(() => {
+                        mainDash.classList.add('opacity-100');
+                    }, 50);
+                    playAmbientMelody();
+                    showCustomToast('مرحباً بكِ في عالمنا الأبدي المشرق', '✨');
+                    initSignaturePad();
+                }, 1000);
+            }, 800);
+        }
+
+        function populateTabsAndPages() {
+            const tabsContainer = document.getElementById('monthTabs');
+            const pagesContainer = document.getElementById('monthPages');
+            
+            tabsContainer.innerHTML = '';
+            pagesContainer.innerHTML = '';
+            
+            monthStories.forEach((m, idx) => {
+                const isFirst = idx === 0;
+                const tabId = idx + 1;
+                
+                const tabBtn = document.createElement('button');
+                tabBtn.id = `tab-${tabId}`;
+                tabBtn.onclick = () => switchActivePage(tabId);
+                tabBtn.className = `shrink-0 flex items-center justify-between px-5 py-4 rounded-2xl border border-rose-500/20 text-rose-200 hover:bg-rose-950/40 transition-all text-xs md:text-sm w-max lg:w-full shadow-sm ${isFirst ? 'active-tab' : ''}`;
+                tabBtn.innerHTML = `
+                    <div class="flex items-center space-x-3 space-x-reverse">
+                        <span class="text-xl drop-shadow-md">${m.icon}</span>
+                        <span class="font-black">الشهر ${tabId}</span>
+                    </div>
+                    <span class="text-[10px] bg-rose-600/20 text-rose-300 font-bold px-2 py-1 rounded-full mr-2 hidden lg:inline border border-rose-500/10">${m.subtitle}</span>
+                `;
+                tabsContainer.appendChild(tabBtn);
+                
+                const article = document.createElement('article');
+                article.id = `page-${tabId}`;
+                article.className = `glass-panel p-6 md:p-10 rounded-[3rem] border border-rose-500/20 shadow-[0_10px_40px_rgba(0,0,0,0.6)] space-y-8 ${isFirst ? '' : 'hidden'}`;
+                article.innerHTML = `
+                    <div class="flex items-center space-x-4 space-x-reverse border-b border-rose-500/20 pb-5">
+                        <span class="text-4xl md:text-5xl drop-shadow-lg">${m.icon}</span>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-black text-rose-100 drop-shadow-md leading-snug">${m.title}</h3>
+                            <span class="text-[11px] text-amber-400 font-black tracking-wider uppercase mt-1 block">${m.subtitle}</span>
+                        </div>
+                    </div>
+                    <p class="poetic-flow text-rose-100/90 text-justify">
+                        ${m.story}
+                    </p>
+                    <div class="border-t border-rose-500/20 pt-6">
+                        ${m.widgetHtml}
+                    </div>
+                `;
+                pagesContainer.appendChild(article);
+            });
+        }
+
+        function switchActivePage(tabNum) {
+            for (let i = 1; i <= monthStories.length; i++) {
+                const page = document.getElementById(`page-${i}`);
+                const tab = document.getElementById(`tab-${i}`);
+                if (page) page.classList.add('hidden');
+                if (tab) tab.classList.remove('active-tab');
+            }
+            
+            const activePage = document.getElementById(`page-${tabNum}`);
+            const activeTab = document.getElementById(`tab-${tabNum}`);
+            
+            if (activePage) {
+                activePage.classList.remove('hidden');
+                activePage.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'translateY(0)' }], { duration: 400, easing: 'ease-out' });
+            }
+            if (activeTab) activeTab.classList.add('active-tab');
+            
+            const tabsContainer = document.getElementById('monthTabs');
+            if (activeTab) {
+                tabsContainer.scrollTo({
+                    left: activeTab.offsetLeft - (tabsContainer.clientWidth / 2) + (activeTab.clientWidth / 2),
+                    behavior: 'smooth'
+                });
+            }
+            
+            showCustomToast(`تصفح الشهر رقم ${tabNum} في سجل حبنا الأبدي`, '📖');
+            
+            if (tabNum === 17) {
+                setTimeout(initSignaturePad, 100);
+            }
+        }
+
+        function showCustomToast(text, icon = '❤️') {
+            const toast = document.getElementById('toastNotification');
+            const toastText = document.getElementById('toastText');
+            const toastIcon = document.getElementById('toastIcon');
+            
+            toastText.innerText = text;
+            toastIcon.innerText = icon;
+            
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+
+        function sparkConnection() {
+            const res = document.getElementById('sparkResult');
+            res.innerText = 'تم توليد وميض اللقاء، وعادت الذكرى الدافئة كالنور الوهاج.';
+            res.style.opacity = 0;
+            setTimeout(() => { res.style.opacity = 1; }, 50);
+            triggerExplosion('star');
+            showCustomToast('تأسس وميض البداية بنجاح في قلبينا', '⚡');
+        }
+
+        function revealSecret(id, text) {
+            const msg = document.getElementById('secretMessage');
+            msg.innerText = text;
+            msg.style.opacity = 0;
+            setTimeout(() => { msg.style.opacity = 1; }, 50);
+            showCustomToast('تم فتح ظرف المحادثات السرية بنجاح', '💌');
+        }
+
+        function generateVoicePulse() {
+            try {
+                const ctx = getAudioContext();
+                const now = ctx.currentTime;
+                
+                const melody = [329.63, 392.00, 440.00, 523.25, 587.33];
+                melody.forEach((freq, idx) => {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.2);
+                    gain.gain.setValueAtTime(0, now + idx * 0.2);
+                    gain.gain.linearRampToValueAtTime(0.08, now + idx * 0.2 + 0.05);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.2 + 0.4);
+                    osc.start(now + idx * 0.2);
+                    osc.stop(now + idx * 0.2 + 0.5);
+                });
+                
+                const waves = document.querySelectorAll('#voiceWaves div');
+                waves.forEach((w, i) => {
+                    setTimeout(() => {
+                        w.style.height = (Math.floor(Math.random() * 30) + 10) + 'px';
+                        setTimeout(() => { w.style.height = '8px'; }, 400);
+                    }, i * 100);
+                });
+                showCustomToast('نبرة صوتكِ هي الأمان والوطن الحقيقي لي', '🔊');
+            } catch (e) {}
+        }
+
+        function sealPromise() {
+            showCustomToast('تم ختم ميثاق الوفاء الأبدي لعينيكِ الساحرتين', '🖋️');
+            triggerExplosion('heart');
+        }
+
+        function selectMovie(title) {
+            document.getElementById('movieScreen').classList.remove('hidden');
+            document.getElementById('currentMovie').innerText = title;
+            showCustomToast(`بدأ عرض سهرتنا الليلة: ${title}`, '🍿');
+        }
+
+        function playCassette() {
+            try {
+                const ctx = getAudioContext();
+                const now = ctx.currentTime;
+                
+                const melodies = [349.23, 392.00, 440.00, 493.88, 523.25, 493.88, 440.00, 392.00];
+                melodies.forEach((freq, idx) => {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(freq, now + idx * 0.25);
+                    gain.gain.setValueAtTime(0, now + idx * 0.25);
+                    gain.gain.linearRampToValueAtTime(0.04, now + idx * 0.25 + 0.1);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.25 + 0.6);
+                    osc.start(now + idx * 0.25);
+                    osc.stop(now + idx * 0.25 + 0.7);
+                });
+                showCustomToast('أغنية الليل الحالمة تعزف الآن لتنير وجدانكِ', '📻');
+            } catch (e) {}
+        }
+
+        function dissolveDistance() {
+            const sender = document.getElementById('locSender');
+            const receiver = document.getElementById('locReceiver');
+            const line = document.getElementById('radarLine');
+            
+            sender.style.transform = 'translateX(-30px)';
+            receiver.style.transform = 'translateX(30px)';
+            line.style.transform = 'scaleX(0)';
+            
+            setTimeout(() => {
+                showCustomToast('تم صهر المسافات وتوحيد قلبينا في نقطة الصفر الروحية', '🌍');
+                triggerExplosion('heart');
+            }, 1000);
+        }
+
+        function eraseAnger(val) {
+            const status = document.getElementById('angerStatus');
+            if (val > 85) {
+                status.innerText = 'تمت إزالة غيمات العتب وصارت سماؤنا مشرقة بنور الوفاء';
+                status.style.opacity = 1;
+                if(val == 100) triggerExplosion('heart');
+            } else {
+                status.innerText = 'اسحبي المزلاج بالكامل لتبديد العتب ومسح الغيمات';
+                status.style.opacity = 0.7;
+            }
+        }
+
+        function revealPromise() {
+            const box = document.getElementById('promiseTextBox');
+            const rand = romanticPromises[Math.floor(Math.random() * romanticPromises.length)];
+            box.innerText = rand;
+            box.classList.remove('opacity-0', 'scale-95');
+            box.classList.add('opacity-100', 'scale-100');
+            showCustomToast('تم فتح ميثاق وعهد جديد مكتوب بنور قلبي', '📜');
+        }
+
+        let currentFireSize = 1;
+        function feedFire() {
+            const container = document.getElementById('fireContainer');
+            const glow = document.getElementById('fireGlow');
+            currentFireSize += 0.2;
+            if (currentFireSize > 2) currentFireSize = 1;
+            container.style.transform = `scale(${currentFireSize})`;
+            glow.style.backgroundColor = `rgba(249, 115, 22, ${currentFireSize * 0.3})`;
+            showCustomToast('حرارة شوقنا تشتعل وتذيب كل صقيع الشتاء الثاني', '🔥');
+            triggerExplosion('star');
+        }
+
+        function triggerStats() {
+            let hrs = 0, msgs = 0, hz = 0;
+            
+            const int1 = setInterval(() => {
+                hrs += 62;
+                if (hrs >= 2480) { hrs = 2480; clearInterval(int1); }
+                document.getElementById('statHrs').innerText = hrs.toLocaleString();
+            }, 25);
+            
+            const int2 = setInterval(() => {
+                msgs += 2108;
+                if (msgs >= 84320) { msgs = 84320; clearInterval(int2); }
+                document.getElementById('statMsgs').innerText = msgs.toLocaleString();
+            }, 25);
+            
+            const int3 = setInterval(() => {
+                hz += 1355250;
+                if (hz >= 54210000) { hz = 54210000; clearInterval(int3); }
+                document.getElementById('statHz').innerText = hz.toLocaleString();
+            }, 25);
+            
+            showCustomToast('تم تحميل سجلات وإحصائيات عامنا الأول بنجاح', '📊');
+        }
+
+        function launchFireworks() {
+            triggerExplosion('star');
+            setTimeout(() => triggerExplosion('kiss'), 300);
+            setTimeout(() => triggerExplosion('heart'), 600);
+            showCustomToast('ألعاب نارية أثيرية تزين سماء عالمنا المشترك', '🎇');
+        }
+
+        function claimValentineBadge() {
+            showCustomToast('تم تفعيل وسام حبنا وتثبيته في سجل القلوب الخالدة', '🎖️');
+            triggerExplosion('heart');
+        }
+
+        function createRipple(e) {
+            const ocean = document.getElementById('soulOcean');
+            const rect = ocean.getBoundingClientRect();
+            const circle = document.createElement('div');
+            circle.className = 'absolute bg-rose-500/40 rounded-full animate-ping pointer-events-none shadow-[0_0_15px_rgba(244,63,94,0.8)]';
+            circle.style.width = '40px';
+            circle.style.height = '40px';
+            circle.style.left = `${e.clientX - rect.left - 20}px`;
+            circle.style.top = `${e.clientY - rect.top - 20}px`;
+            ocean.appendChild(circle);
+            setTimeout(() => circle.remove(), 1000);
+            triggerExplosion('heart');
+            showCustomToast('تم إرسال تموج روحي دافئ يعانق قلبكِ الآن', '🌊');
+        }
+
+        function bloomFlower(id) {
+            const names = ['ياسمين', 'جوري', 'نرجس'];
+            const status = document.getElementById('flowerStatus');
+            status.innerText = `تفتحت زهرة الـ ${names[id - 1]} فواحة بعبير حبنا في بستان فؤادكِ`;
+            status.style.opacity = 1;
+            triggerExplosion('heart');
+            showCustomToast('فاحت رائحة الورد والياسمين في بستان قلبينا', '🌸');
+        }
+
+        let sigCanvas, sigCtx, isDrawing = false;
+
+        function initSignaturePad() {
+            sigCanvas = document.getElementById('signaturePad');
+            if (!sigCanvas) return;
+            sigCtx = sigCanvas.getContext('2d');
+            sigCtx.strokeStyle = '#f43f5e';
+            sigCtx.lineWidth = 3;
+            sigCtx.lineCap = 'round';
+            sigCtx.lineJoin = 'round';
+            sigCtx.shadowBlur = 5;
+            sigCtx.shadowColor = '#f43f5e';
+            
+            const getPos = (e) => {
+                const rect = sigCanvas.getBoundingClientRect();
+                const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+                const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+                const scaleX = sigCanvas.width / rect.width;
+                const scaleY = sigCanvas.height / rect.height;
+                return {
+                    x: (clientX - rect.left) * scaleX,
+                    y: (clientY - rect.top) * scaleY
+                };
+            };
+
+            const startDraw = (e) => {
+                isDrawing = true;
+                const pos = getPos(e);
+                sigCtx.beginPath();
+                sigCtx.moveTo(pos.x, pos.y);
+                e.preventDefault();
+            };
+
+            const draw = (e) => {
+                if (!isDrawing) return;
+                const pos = getPos(e);
+                sigCtx.lineTo(pos.x, pos.y);
+                sigCtx.stroke();
+                e.preventDefault();
+            };
+
+            const stopDraw = () => { isDrawing = false; };
+
+            sigCanvas.addEventListener('mousedown', startDraw);
+            sigCanvas.addEventListener('mousemove', draw);
+            window.addEventListener('mouseup', stopDraw);
+            sigCanvas.addEventListener('touchstart', startDraw, { passive: false });
+            sigCanvas.addEventListener('touchmove', draw, { passive: false });
+            window.addEventListener('touchend', stopDraw);
+        }
+
+        function clearSignature() {
+            if (sigCtx && sigCanvas) {
+                sigCtx.clearRect(0, 0, sigCanvas.width, sigCanvas.height);
+            }
+        }
+
+        function signCovenant() {
+            showCustomToast('تم توقيع وتوثيق ميثاق الـ 17 شهراً وعهد الحب الأبدي الممتد', '👑');
+            for(let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    triggerExplosion('heart');
+                    triggerExplosion('star');
+                }, i * 250);
+            }
+        }
+
+        const canvas = document.getElementById('loveFieldCanvas');
+        const ctxCanvas = canvas.getContext('2d');
+        let loveParticles = [];
+
+        function adjustCanvasSize() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', adjustCanvasSize);
+        adjustCanvasSize();
+
+        class LoveParticle {
+            constructor(particleType = 'heart', isExplosion = false, originX, originY) {
+                this.particleType = particleType;
+                this.x = isExplosion ? originX : Math.random() * canvas.width;
+                this.y = isExplosion ? originY : canvas.height + 30;
+                this.size = Math.random() * 12 + 6;
+                this.velX = (Math.random() - 0.5) * (isExplosion ? 6 : 2);
+                this.velY = isExplosion ? (Math.random() * -8 - 3) : (Math.random() * -2.5 - 1);
+                this.opacity = 1;
+                this.fadeRate = Math.random() * 0.008 + 0.004;
+                this.rotAngle = Math.random() * Math.PI * 2;
+                this.rotSpeed = (Math.random() - 0.5) * 0.05;
+            }
+
+            render() {
+                ctxCanvas.save();
+                ctxCanvas.globalAlpha = this.opacity;
+                ctxCanvas.translate(this.x, this.y);
+                ctxCanvas.rotate(this.rotAngle);
+                ctxCanvas.shadowBlur = 10;
+
+                if (this.particleType === 'heart') {
+                    ctxCanvas.fillStyle = '#f43f5e';
+                    ctxCanvas.shadowColor = '#f43f5e';
+                    ctxCanvas.beginPath();
+                    ctxCanvas.moveTo(0, 0);
+                    ctxCanvas.bezierCurveTo(-this.size/2, -this.size/2, -this.size, 0, 0, this.size);
+                    ctxCanvas.bezierCurveTo(this.size, 0, this.size/2, -this.size/2, 0, 0);
+                    ctxCanvas.fill();
+                } else if (this.particleType === 'kiss') {
+                    ctxCanvas.fillStyle = '#ef4444';
+                    ctxCanvas.shadowColor = '#ef4444';
+                    ctxCanvas.beginPath();
+                    ctxCanvas.arc(-this.size/3, 0, this.size/3, 0, Math.PI, true);
+                    ctxCanvas.arc(this.size/3, 0, this.size/3, 0, Math.PI, true);
+                    ctxCanvas.quadraticCurveTo(0, this.size/2, -this.size/3, 0);
+                    ctxCanvas.fill();
+                } else {
+                    ctxCanvas.fillStyle = '#facc15';
+                    ctxCanvas.shadowColor = '#facc15';
+                    ctxCanvas.beginPath();
+                    for (let i = 0; i < 5; i++) {
+                        ctxCanvas.lineTo(Math.cos((18 + i * 72) * Math.PI / 180) * this.size, -Math.sin((18 + i * 72) * Math.PI / 180) * this.size);
+                        ctxCanvas.lineTo(Math.cos((54 + i * 72) * Math.PI / 180) * (this.size/2.5), -Math.sin((54 + i * 72) * Math.PI / 180) * (this.size/2.5));
+                    }
+                    ctxCanvas.closePath();
+                    ctxCanvas.fill();
+                }
+                ctxCanvas.restore();
+            }
+
+            advance() {
+                this.x += this.velX;
+                this.y += this.velY;
+                this.rotAngle += this.rotSpeed;
+                this.opacity -= this.fadeRate;
+            }
+        }
+
+        function startParticleAnimation() {
+            ctxCanvas.clearRect(0, 0, canvas.width, canvas.height);
+            if (loveParticles.length < 50 && Math.random() < 0.04) {
+                loveParticles.push(new LoveParticle('heart'));
+            }
+            for (let i = loveParticles.length - 1; i >= 0; i--) {
+                loveParticles[i].advance();
+                loveParticles[i].render();
+                if (loveParticles[i].opacity <= 0 || loveParticles[i].y < -40) {
+                    loveParticles.splice(i, 1);
+                }
+            }
+            requestAnimationFrame(startParticleAnimation);
+        }
+
+        function pourLove(type) {
+            for (let i = 0; i < 25; i++) {
+                loveParticles.push(new LoveParticle(type, true, Math.random() * canvas.width, canvas.height - 20));
+            }
+            const soundNames = {'heart': 'قلوب الشوق والأمان', 'kiss': 'قبلات طائرة دافئة', 'star': 'شهب ونوتات مضيئة'};
+            showCustomToast(`تم إطلاق شلال ${soundNames[type]} ليعانق روحكِ`, '❤️');
+        }
+
+        function triggerExplosion(type) {
+            const cx = Math.random() * (canvas.width - 100) + 50;
+            const cy = Math.random() * (canvas.height/2) + canvas.height/4;
+            for (let i = 0; i < 15; i++) {
+                loveParticles.push(new LoveParticle(type, true, cx, cy));
+            }
+        }
+
+        window.onload = function() {
+            populateTabsAndPages();
+            setInterval(updateTimer, 1000);
+            updateTimer();
+            startParticleAnimation();
+        }
+    </script>
+</body>
+</html>
